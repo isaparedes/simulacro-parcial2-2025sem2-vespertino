@@ -1,0 +1,12 @@
+#map {
+    text-align: center;
+}
+
+.flagBtnDiv {
+    display: grid;
+    grid-template-columns: repeat(3, max-content); /* columnas ajustadas al contenido */
+    gap: 8px;
+    justify-content: center; /* centra el grid */
+    margin-bottom: 8px;
+}
+
